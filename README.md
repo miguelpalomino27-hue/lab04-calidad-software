@@ -82,3 +82,8 @@ Los casos de prueba están gestionados también en **Jira**, donde se realiza:
 Los casos de prueba y su seguimiento se gestionan en Jira:
 
 https://unsch-team-kkrox8jd.atlassian.net/jira/software/projects/LT/boards/34?atlOrigin=eyJpIjoiMzhhYTE2Y2FkMmNiNDQxMzk3YmI1ZjVmY2E1M2Q0ZTQiLCJwIjoiaiJ9
+
+## 🔗 Evidencias
+
+![alt text](image.png)
+![alt text](image-1.png)
